@@ -814,6 +814,276 @@
       "submissions": [
         {"id":2136551812,"status":"Accepted","lang":"python3","timestamp":1788970169,"runtime":"3 ms","memory":"23.4 MB"}
       ]
+    },
+    "di-string-match": {
+      "id": "942",
+      "title": "DI String Match",
+      "slug": "di-string-match",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","String","Greedy"],
+      "topic": "Array",
+      "dir": "Array/0942-di-string-match",
+      "first_attempt_at": 1788970207,
+      "last_attempt_at": 1788970207,
+      "solved_at": 1788970207,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136552605,"status":"Accepted","lang":"python3","timestamp":1788970207,"runtime":"1 ms","memory":"19.9 MB"}
+      },
+      "submissions": [
+        {"id":2136552605,"status":"Accepted","lang":"python3","timestamp":1788970207,"runtime":"1 ms","memory":"19.9 MB"}
+      ]
+    },
+    "largest-perimeter-triangle": {
+      "id": "976",
+      "title": "Largest Perimeter Triangle",
+      "slug": "largest-perimeter-triangle",
+      "difficulty": "Easy",
+      "tags": ["Array","Math","Greedy","Sorting","Quicksort","Polygons"],
+      "topic": "Array",
+      "dir": "Array/0976-largest-perimeter-triangle",
+      "first_attempt_at": 1788970271,
+      "last_attempt_at": 1788970271,
+      "solved_at": 1788970271,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136553856,"status":"Accepted","lang":"python3","timestamp":1788970271,"runtime":"18 ms","memory":"20.3 MB"}
+      },
+      "submissions": [
+        {"id":2136553856,"status":"Accepted","lang":"python3","timestamp":1788970271,"runtime":"18 ms","memory":"20.3 MB"}
+      ]
+    },
+    "maximize-sum-of-array-after-k-negations": {
+      "id": "1005",
+      "title": "Maximize Sum Of Array After K Negations",
+      "slug": "maximize-sum-of-array-after-k-negations",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/1005-maximize-sum-of-array-after-k-negations",
+      "first_attempt_at": 1788970311,
+      "last_attempt_at": 1788970311,
+      "solved_at": 1788970311,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136554664,"status":"Accepted","lang":"python3","timestamp":1788970311,"runtime":"0 ms","memory":"19.1 MB"}
+      },
+      "submissions": [
+        {"id":2136554664,"status":"Accepted","lang":"python3","timestamp":1788970311,"runtime":"0 ms","memory":"19.1 MB"}
+      ]
+    },
+    "partition-array-into-three-parts-with-equal-sum": {
+      "id": "1013",
+      "title": "Partition Array Into Three Parts With Equal Sum",
+      "slug": "partition-array-into-three-parts-with-equal-sum",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy"],
+      "topic": "Array",
+      "dir": "Array/1013-partition-array-into-three-parts-with-equal-sum",
+      "first_attempt_at": 1788970349,
+      "last_attempt_at": 1788970349,
+      "solved_at": 1788970349,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136555482,"status":"Accepted","lang":"python3","timestamp":1788970349,"runtime":"3 ms","memory":"24.9 MB"}
+      },
+      "submissions": [
+        {"id":2136555482,"status":"Accepted","lang":"python3","timestamp":1788970349,"runtime":"3 ms","memory":"24.9 MB"}
+      ]
+    },
+    "minimum-cost-to-move-chips-to-the-same-position": {
+      "id": "1217",
+      "title": "Minimum Cost to Move Chips to The Same Position",
+      "slug": "minimum-cost-to-move-chips-to-the-same-position",
+      "difficulty": "Easy",
+      "tags": ["Array","Math","Greedy"],
+      "topic": "Array",
+      "dir": "Array/1217-minimum-cost-to-move-chips-to-the-same-position",
+      "first_attempt_at": 1788970400,
+      "last_attempt_at": 1788970400,
+      "solved_at": 1788970400,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136556546,"status":"Accepted","lang":"python3","timestamp":1788970400,"runtime":"0 ms","memory":"19.4 MB"}
+      },
+      "submissions": [
+        {"id":2136556546,"status":"Accepted","lang":"python3","timestamp":1788970400,"runtime":"0 ms","memory":"19.4 MB"}
+      ]
+    },
+    "split-a-string-in-balanced-strings": {
+      "id": "1221",
+      "title": "Split a String in Balanced Strings",
+      "slug": "split-a-string-in-balanced-strings",
+      "difficulty": "Easy",
+      "tags": ["String","Greedy","Counting"],
+      "topic": "String",
+      "dir": "String/1221-split-a-string-in-balanced-strings",
+      "first_attempt_at": 1788970445,
+      "last_attempt_at": 1788970445,
+      "solved_at": 1788970445,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136557517,"status":"Accepted","lang":"python3","timestamp":1788970445,"runtime":"2 ms","memory":"19.2 MB"}
+      },
+      "submissions": [
+        {"id":2136557517,"status":"Accepted","lang":"python3","timestamp":1788970445,"runtime":"2 ms","memory":"19.2 MB"}
+      ]
+    },
+    "maximum-69-number": {
+      "id": "1323",
+      "title": "Maximum 69 Number",
+      "slug": "maximum-69-number",
+      "difficulty": "Easy",
+      "tags": ["Math","Greedy"],
+      "topic": "Math",
+      "dir": "Math/1323-maximum-69-number",
+      "first_attempt_at": 1788970486,
+      "last_attempt_at": 1788970486,
+      "solved_at": 1788970486,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136558417,"status":"Accepted","lang":"python3","timestamp":1788970486,"runtime":"0 ms","memory":"19.2 MB"}
+      },
+      "submissions": [
+        {"id":2136558417,"status":"Accepted","lang":"python3","timestamp":1788970486,"runtime":"0 ms","memory":"19.2 MB"}
+      ]
+    },
+    "minimum-subsequence-in-non-increasing-order": {
+      "id": "1403",
+      "title": "Minimum Subsequence in Non-Increasing Order",
+      "slug": "minimum-subsequence-in-non-increasing-order",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy","Sorting"],
+      "topic": "Array",
+      "dir": "Array/1403-minimum-subsequence-in-non-increasing-order",
+      "first_attempt_at": 1788970554,
+      "last_attempt_at": 1788970554,
+      "solved_at": 1788970554,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136559907,"status":"Accepted","lang":"python3","timestamp":1788970554,"runtime":"3 ms","memory":"19.4 MB"}
+      },
+      "submissions": [
+        {"id":2136559907,"status":"Accepted","lang":"python3","timestamp":1788970554,"runtime":"3 ms","memory":"19.4 MB"}
+      ]
+    },
+    "minimum-operations-to-make-the-array-increasing": {
+      "id": "1827",
+      "title": "Minimum Operations to Make the Array Increasing",
+      "slug": "minimum-operations-to-make-the-array-increasing",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy"],
+      "topic": "Array",
+      "dir": "Array/1827-minimum-operations-to-make-the-array-increasing",
+      "first_attempt_at": 1788970601,
+      "last_attempt_at": 1788970601,
+      "solved_at": 1788970601,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136560921,"status":"Accepted","lang":"python3","timestamp":1788970601,"runtime":"109 ms","memory":"19.8 MB"}
+      },
+      "submissions": [
+        {"id":2136560921,"status":"Accepted","lang":"python3","timestamp":1788970601,"runtime":"109 ms","memory":"19.8 MB"}
+      ]
+    },
+    "minimum-number-of-moves-to-seat-everyone": {
+      "id": "2037",
+      "title": "Minimum Number of Moves to Seat Everyone",
+      "slug": "minimum-number-of-moves-to-seat-everyone",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy","Sorting","Counting Sort"],
+      "topic": "Array",
+      "dir": "Array/2037-minimum-number-of-moves-to-seat-everyone",
+      "first_attempt_at": 1788970644,
+      "last_attempt_at": 1788970644,
+      "solved_at": 1788970644,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136561882,"status":"Accepted","lang":"python3","timestamp":1788970644,"runtime":"3 ms","memory":"19.2 MB"}
+      },
+      "submissions": [
+        {"id":2136561882,"status":"Accepted","lang":"python3","timestamp":1788970644,"runtime":"3 ms","memory":"19.2 MB"}
+      ]
+    },
+    "minimum-sum-of-four-digit-number-after-splitting-digits": {
+      "id": "2160",
+      "title": "Minimum Sum of Four Digit Number After Splitting Digits",
+      "slug": "minimum-sum-of-four-digit-number-after-splitting-digits",
+      "difficulty": "Easy",
+      "tags": ["Math","Greedy","Sorting"],
+      "topic": "Math",
+      "dir": "Math/2160-minimum-sum-of-four-digit-number-after-splitting-digits",
+      "first_attempt_at": 1788970700,
+      "last_attempt_at": 1788970700,
+      "solved_at": 1788970700,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136563142,"status":"Accepted","lang":"python3","timestamp":1788970700,"runtime":"0 ms","memory":"19.2 MB"}
+      },
+      "submissions": [
+        {"id":2136563142,"status":"Accepted","lang":"python3","timestamp":1788970700,"runtime":"0 ms","memory":"19.2 MB"}
+      ]
+    },
+    "lexicographically-smallest-palindrome": {
+      "id": "2697",
+      "title": "Lexicographically Smallest Palindrome",
+      "slug": "lexicographically-smallest-palindrome",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String","Greedy"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/2697-lexicographically-smallest-palindrome",
+      "first_attempt_at": 1788970776,
+      "last_attempt_at": 1788970776,
+      "solved_at": 1788970776,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136564821,"status":"Accepted","lang":"python3","timestamp":1788970776,"runtime":"54 ms","memory":"19.3 MB"}
+      },
+      "submissions": [
+        {"id":2136564821,"status":"Accepted","lang":"python3","timestamp":1788970776,"runtime":"54 ms","memory":"19.3 MB"}
+      ]
+    },
+    "maximum-sum-with-exactly-k-elements": {
+      "id": "2656",
+      "title": "Maximum Sum With Exactly K Elements ",
+      "slug": "maximum-sum-with-exactly-k-elements",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy"],
+      "topic": "Array",
+      "dir": "Array/2656-maximum-sum-with-exactly-k-elements",
+      "first_attempt_at": 1788970841,
+      "last_attempt_at": 1788970841,
+      "solved_at": 1788970841,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136566190,"status":"Accepted","lang":"python3","timestamp":1788970841,"runtime":"7 ms","memory":"19.3 MB"}
+      },
+      "submissions": [
+        {"id":2136566190,"status":"Accepted","lang":"python3","timestamp":1788970841,"runtime":"7 ms","memory":"19.3 MB"}
+      ]
+    },
+    "maximum-odd-binary-number": {
+      "id": "2864",
+      "title": "Maximum Odd Binary Number",
+      "slug": "maximum-odd-binary-number",
+      "difficulty": "Easy",
+      "tags": ["Math","String","Greedy"],
+      "topic": "Math",
+      "dir": "Math/2864-maximum-odd-binary-number",
+      "first_attempt_at": 1788970883,
+      "last_attempt_at": 1788970883,
+      "solved_at": 1788970883,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136567111,"status":"Accepted","lang":"python3","timestamp":1788970883,"runtime":"0 ms","memory":"19.3 MB"}
+      },
+      "submissions": [
+        {"id":2136567111,"status":"Accepted","lang":"python3","timestamp":1788970883,"runtime":"0 ms","memory":"19.3 MB"}
+      ]
+    },
+    "count-odd-numbers-in-an-interval-range": {
+      "id": "1523",
+      "title": "Count Odd Numbers in an Interval Range",
+      "slug": "count-odd-numbers-in-an-interval-range",
+      "difficulty": "Easy",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/1523-count-odd-numbers-in-an-interval-range",
+      "first_attempt_at": 1790158420,
+      "last_attempt_at": 1790158420,
+      "solved_at": 1790158420,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2150755010,"status":"Accepted","lang":"cpp","timestamp":1790158420,"runtime":"3 ms","memory":"7.7 MB"}
+      },
+      "submissions": [
+        {"id":2150755010,"status":"Accepted","lang":"cpp","timestamp":1790158420,"runtime":"3 ms","memory":"7.7 MB"}
+      ]
     }
   }
 }
