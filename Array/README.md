@@ -4,7 +4,7 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 41 | 41 | 0 | 20 | 21 | 0 |
+| 43 | 43 | 0 | 22 | 21 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18,10 +18,12 @@
 | 121 | [Best Time to Buy and Sell Stock](../Array/0121-best-time-to-buy-and-sell-stock/README.md) | Easy | Solved | 1 | python3 | 2026-08-08 |
 | 169 | [Majority Element](../Array/0169-majority-element/README.md) | Easy | Solved | 1 | python3 | 2026-08-09 |
 | 215 | [Kth Largest Element in an Array](../Array/0215-kth-largest-element-in-an-array/README.md) | Medium | Solved | 1 | python3 | 2026-08-09 |
+| 217 | [Contains Duplicate](../Array/0217-contains-duplicate/README.md) | Easy | Solved | 1 | cpp | 2026-10-01 |
 | 240 | [Search a 2D Matrix II](../Array/0240-search-a-2d-matrix-ii/README.md) | Medium | Solved | 1 | python3 | 2026-08-09 |
 | 307 | [Range Sum Query - Mutable](../Array/0307-range-sum-query-mutable/README.md) | Medium | Solved | 1 | python3 | 2026-08-09 |
 | 324 | [Wiggle Sort II](../Array/0324-wiggle-sort-ii/README.md) | Medium | Solved | 1 | python3 | 2026-08-09 |
 | 347 | [Top K Frequent Elements](../Array/0347-top-k-frequent-elements/README.md) | Medium | Solved | 1 | python3 | 2026-08-09 |
+| 349 | [Intersection of Two Arrays](../Array/0349-intersection-of-two-arrays/README.md) | Easy | Solved | 1 | cpp | 2026-10-01 |
 | 427 | [Construct Quad Tree](../Array/0427-construct-quad-tree/README.md) | Medium | Solved | 1 | python3 | 2026-08-09 |
 | 455 | [Assign Cookies](../Array/0455-assign-cookies/README.md) | Easy | Solved | 1 | python3 | 2026-09-09 |
 | 561 | [Array Partition](../Array/0561-array-partition/README.md) | Easy | Solved | 1 | python3 | 2026-09-09 |

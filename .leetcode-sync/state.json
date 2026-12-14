@@ -1084,6 +1084,278 @@
       "submissions": [
         {"id":2150755010,"status":"Accepted","lang":"cpp","timestamp":1790158420,"runtime":"3 ms","memory":"7.7 MB"}
       ]
+    },
+    "contains-duplicate": {
+      "id": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0217-contains-duplicate",
+      "first_attempt_at": 1790848553,
+      "last_attempt_at": 1790848553,
+      "solved_at": 1790848553,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2159076736,"status":"Accepted","lang":"cpp","timestamp":1790848553,"runtime":"31 ms","memory":"82.8 MB"}
+      },
+      "submissions": [
+        {"id":2159076736,"status":"Accepted","lang":"cpp","timestamp":1790848553,"runtime":"31 ms","memory":"82.8 MB"}
+      ]
+    },
+    "intersection-of-two-arrays": {
+      "id": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Two Pointers","Binary Search","Sorting"],
+      "topic": "Array",
+      "dir": "Array/0349-intersection-of-two-arrays",
+      "first_attempt_at": 1790849466,
+      "last_attempt_at": 1790849466,
+      "solved_at": 1790849466,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2159088484,"status":"Accepted","lang":"cpp","timestamp":1790849466,"runtime":"3 ms","memory":"13.7 MB"}
+      },
+      "submissions": [
+        {"id":2159088484,"status":"Accepted","lang":"cpp","timestamp":1790849466,"runtime":"3 ms","memory":"13.7 MB"}
+      ]
+    },
+    "valid-parentheses": {
+      "id": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "difficulty": "Easy",
+      "tags": ["String","Stack","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/0020-valid-parentheses",
+      "first_attempt_at": 1790849674,
+      "last_attempt_at": 1790849674,
+      "solved_at": 1790849674,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2159091169,"status":"Accepted","lang":"cpp","timestamp":1790849674,"runtime":"3 ms","memory":"8.9 MB"}
+      },
+      "submissions": [
+        {"id":2159091169,"status":"Accepted","lang":"cpp","timestamp":1790849674,"runtime":"3 ms","memory":"8.9 MB"}
+      ]
+    },
+    "to-lower-case": {
+      "id": "709",
+      "title": "To Lower Case",
+      "slug": "to-lower-case",
+      "difficulty": "Easy",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/0709-to-lower-case",
+      "first_attempt_at": 1791454321,
+      "last_attempt_at": 1791798244,
+      "solved_at": 1791454321,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2170056471,"status":"Accepted","lang":"cpp","timestamp":1791798244,"runtime":"0 ms","memory":"8.3 MB"}
+      },
+      "submissions": [
+        {"id":2166209158,"status":"Accepted","lang":"cpp","timestamp":1791454321,"runtime":null,"memory":null},
+        {"id":2170056471,"status":"Accepted","lang":"cpp","timestamp":1791798244,"runtime":"0 ms","memory":"8.3 MB"}
+      ]
+    },
+    "defanging-an-ip-address": {
+      "id": "1108",
+      "title": "Defanging an IP Address",
+      "slug": "defanging-an-ip-address",
+      "difficulty": "Easy",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/1108-defanging-an-ip-address",
+      "first_attempt_at": 1791455009,
+      "last_attempt_at": 1791455009,
+      "solved_at": 1791455009,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2166218475,"status":"Accepted","lang":"cpp","timestamp":1791455009,"runtime":"2 ms","memory":"7.6 MB"}
+      },
+      "submissions": [
+        {"id":2166218475,"status":"Accepted","lang":"cpp","timestamp":1791455009,"runtime":"2 ms","memory":"7.6 MB"}
+      ]
+    },
+    "reverse-string": {
+      "id": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0344-reverse-string",
+      "first_attempt_at": 1791456004,
+      "last_attempt_at": 1791456004,
+      "solved_at": 1791456004,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2166230684,"status":"Accepted","lang":"cpp","timestamp":1791456004,"runtime":"0 ms","memory":"27.3 MB"}
+      },
+      "submissions": [
+        {"id":2166230684,"status":"Accepted","lang":"cpp","timestamp":1791456004,"runtime":"0 ms","memory":"27.3 MB"}
+      ]
+    },
+    "robot-return-to-origin": {
+      "id": "657",
+      "title": "Robot Return to Origin",
+      "slug": "robot-return-to-origin",
+      "difficulty": "Easy",
+      "tags": ["String","Simulation"],
+      "topic": "String",
+      "dir": "String/0657-robot-return-to-origin",
+      "first_attempt_at": 1791800319,
+      "last_attempt_at": 1791800319,
+      "solved_at": 1791800319,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2170083512,"status":"Accepted","lang":"cpp","timestamp":1791800319,"runtime":"0 ms","memory":"10.4 MB"}
+      },
+      "submissions": [
+        {"id":2170083512,"status":"Accepted","lang":"cpp","timestamp":1791800319,"runtime":"0 ms","memory":"10.4 MB"}
+      ]
+    },
+    "valid-palindrome": {
+      "id": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0125-valid-palindrome",
+      "first_attempt_at": 1791800401,
+      "last_attempt_at": 1791800401,
+      "solved_at": 1791800401,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2170084537,"status":"Accepted","lang":"cpp","timestamp":1791800401,"runtime":"1 ms","memory":"10.6 MB"}
+      },
+      "submissions": [
+        {"id":2170084537,"status":"Accepted","lang":"cpp","timestamp":1791800401,"runtime":"1 ms","memory":"10.6 MB"}
+      ]
+    },
+    "length-of-last-word": {
+      "id": "58",
+      "title": "Length of Last Word",
+      "slug": "length-of-last-word",
+      "difficulty": "Easy",
+      "tags": ["String"],
+      "topic": "String",
+      "dir": "String/0058-length-of-last-word",
+      "first_attempt_at": 1791800547,
+      "last_attempt_at": 1791800547,
+      "solved_at": 1791800547,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2170086332,"status":"Accepted","lang":"cpp","timestamp":1791800547,"runtime":"0 ms","memory":"8.9 MB"}
+      },
+      "submissions": [
+        {"id":2170086332,"status":"Accepted","lang":"cpp","timestamp":1791800547,"runtime":"0 ms","memory":"8.9 MB"}
+      ]
+    },
+    "merge-strings-alternately": {
+      "id": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/1768-merge-strings-alternately",
+      "first_attempt_at": 1791801454,
+      "last_attempt_at": 1791801454,
+      "solved_at": 1791801454,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2170097020,"status":"Accepted","lang":"cpp","timestamp":1791801454,"runtime":"0 ms","memory":"8.4 MB"}
+      },
+      "submissions": [
+        {"id":2170097020,"status":"Accepted","lang":"cpp","timestamp":1791801454,"runtime":"0 ms","memory":"8.4 MB"}
+      ]
+    },
+    "valid-anagram": {
+      "id": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Sorting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0242-valid-anagram",
+      "first_attempt_at": 1791801556,
+      "last_attempt_at": 1791801556,
+      "solved_at": 1791801556,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2170098173,"status":"Accepted","lang":"cpp","timestamp":1791801556,"runtime":"6 ms","memory":"9.7 MB"}
+      },
+      "submissions": [
+        {"id":2170098173,"status":"Accepted","lang":"cpp","timestamp":1791801556,"runtime":"6 ms","memory":"9.7 MB"}
+      ]
+    },
+    "maximum-nesting-depth-of-the-parentheses": {
+      "id": "1614",
+      "title": "Maximum Nesting Depth of the Parentheses",
+      "slug": "maximum-nesting-depth-of-the-parentheses",
+      "difficulty": "Easy",
+      "tags": ["String","Stack","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/1614-maximum-nesting-depth-of-the-parentheses",
+      "first_attempt_at": 1791972487,
+      "last_attempt_at": 1791972553,
+      "solved_at": 1791972487,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2172022465,"status":"Accepted","lang":"cpp","timestamp":1791972553,"runtime":"0 ms","memory":"8.2 MB"}
+      },
+      "submissions": [
+        {"id":2172021657,"status":"Accepted","lang":"cpp","timestamp":1791972487,"runtime":null,"memory":null},
+        {"id":2172022465,"status":"Accepted","lang":"cpp","timestamp":1791972553,"runtime":"0 ms","memory":"8.2 MB"}
+      ]
+    },
+    "find-the-index-of-the-first-occurrence-in-a-string": {
+      "id": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String","String Matching","Z Algorithm","Knuth–Morris–Pratt Algorithm","Boyer–Moore String-Search Algorithm"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "first_attempt_at": 1791973625,
+      "last_attempt_at": 1791973625,
+      "solved_at": 1791973625,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2172035425,"status":"Accepted","lang":"cpp","timestamp":1791973625,"runtime":"0 ms","memory":"9 MB"}
+      },
+      "submissions": [
+        {"id":2172035425,"status":"Accepted","lang":"cpp","timestamp":1791973625,"runtime":"0 ms","memory":"9 MB"}
+      ]
+    },
+    "remove-outermost-parentheses": {
+      "id": "1021",
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "difficulty": "Easy",
+      "tags": ["String","Stack","Bracket Sequences"],
+      "topic": "String",
+      "dir": "String/1021-remove-outermost-parentheses",
+      "first_attempt_at": 1792059320,
+      "last_attempt_at": 1792059320,
+      "solved_at": 1792059320,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2172917746,"status":"Accepted","lang":"cpp","timestamp":1792059320,"runtime":"0 ms","memory":"8.9 MB"}
+      },
+      "submissions": [
+        {"id":2172917746,"status":"Accepted","lang":"cpp","timestamp":1792059320,"runtime":"0 ms","memory":"8.9 MB"}
+      ]
+    },
+    "middle-of-the-linked-list": {
+      "id": "876",
+      "title": "Middle of the Linked List",
+      "slug": "middle-of-the-linked-list",
+      "difficulty": "Easy",
+      "tags": ["Linked List","Two Pointers"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0876-middle-of-the-linked-list",
+      "first_attempt_at": 1792578229,
+      "last_attempt_at": 1792578229,
+      "solved_at": 1792578229,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2177841821,"status":"Accepted","lang":"cpp","timestamp":1792578229,"runtime":"0 ms","memory":"10.1 MB"}
+      },
+      "submissions": [
+        {"id":2177841821,"status":"Accepted","lang":"cpp","timestamp":1792578229,"runtime":"0 ms","memory":"10.1 MB"}
+      ]
     }
   }
 }
