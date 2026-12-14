@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "synced_through": 0,
+  "problems": {
+    "remove-element": {
+      "id": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers"],
+      "topic": "Array",
+      "dir": "Array/0027-remove-element",
+      "first_attempt_at": 1786167986,
+      "last_attempt_at": 1786167986,
+      "solved_at": 1786167986,
+      "languages": {
+        "python3": {"file":"solution.py","id":2098690193,"status":"Accepted","lang":"python3","timestamp":1786167986,"runtime":"0 ms","memory":"19.3 MB"}
+      },
+      "submissions": [
+        {"id":2098690193,"status":"Accepted","lang":"python3","timestamp":1786167986,"runtime":"0 ms","memory":"19.3 MB"}
+      ]
+    },
+    "longest-common-prefix": {
+      "id": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "difficulty": "Easy",
+      "tags": ["Array","String","Trie"],
+      "topic": "Array",
+      "dir": "Array/0014-longest-common-prefix",
+      "first_attempt_at": 1786169554,
+      "last_attempt_at": 1791971615,
+      "solved_at": 1786169554,
+      "languages": {
+        "python3": {"file":"solution.py","id":2098718959,"status":"Accepted","lang":"python3","timestamp":1786169554,"runtime":"0 ms","memory":"19.4 MB"},
+        "cpp": {"file":"solution.cpp","id":2172010850,"status":"Accepted","lang":"cpp","timestamp":1791971615,"runtime":"0 ms","memory":"11.6 MB"}
+      },
+      "submissions": [
+        {"id":2098718959,"status":"Accepted","lang":"python3","timestamp":1786169554,"runtime":"0 ms","memory":"19.4 MB"},
+        {"id":2172010850,"status":"Accepted","lang":"cpp","timestamp":1791971615,"runtime":"0 ms","memory":"11.6 MB"}
+      ]
+    },
+    "best-time-to-buy-and-sell-stock": {
+      "id": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "tags": ["Array","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/0121-best-time-to-buy-and-sell-stock",
+      "first_attempt_at": 1786170816,
+      "last_attempt_at": 1786170816,
+      "solved_at": 1786170816,
+      "languages": {
+        "python3": {"file":"solution.py","id":2098744257,"status":"Accepted","lang":"python3","timestamp":1786170816,"runtime":"22 ms","memory":"28.6 MB"}
+      },
+      "submissions": [
+        {"id":2098744257,"status":"Accepted","lang":"python3","timestamp":1786170816,"runtime":"22 ms","memory":"28.6 MB"}
+      ]
+    },
+    "baseball-game": {
+      "id": "682",
+      "title": "Baseball Game",
+      "slug": "baseball-game",
+      "difficulty": "Easy",
+      "tags": ["Array","Stack","Simulation"],
+      "topic": "Array",
+      "dir": "Array/0682-baseball-game",
+      "first_attempt_at": 1786178128,
+      "last_attempt_at": 1786178128,
+      "solved_at": 1786178128,
+      "languages": {
+        "python3": {"file":"solution.py","id":2098857690,"status":"Accepted","lang":"python3","timestamp":1786178128,"runtime":"0 ms","memory":"19.6 MB"}
+      },
+      "submissions": [
+        {"id":2098857690,"status":"Accepted","lang":"python3","timestamp":1786178128,"runtime":"0 ms","memory":"19.6 MB"}
+      ]
+    },
+    "find-the-lexicographically-smallest-valid-sequence": {
+      "id": "3302",
+      "title": "Find the Lexicographically Smallest Valid Sequence",
+      "slug": "find-the-lexicographically-smallest-valid-sequence",
+      "difficulty": "Medium",
+      "tags": ["Two Pointers","String","Dynamic Programming","Greedy"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/3302-find-the-lexicographically-smallest-valid-sequence",
+      "first_attempt_at": 1786183136,
+      "last_attempt_at": 1786183136,
+      "solved_at": 1786183136,
+      "languages": {
+        "python3": {"file":"solution.py","id":2098941762,"status":"Accepted","lang":"python3","timestamp":1786183136,"runtime":"419 ms","memory":"46.7 MB"}
+      },
+      "submissions": [
+        {"id":2098941762,"status":"Accepted","lang":"python3","timestamp":1786183136,"runtime":"419 ms","memory":"46.7 MB"}
+      ]
+    },
+    "maximum-subarray": {
+      "id": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Dynamic Programming"],
+      "topic": "Array",
+      "dir": "Array/0053-maximum-subarray",
+      "first_attempt_at": 1786183681,
+      "last_attempt_at": 1786183681,
+      "solved_at": 1786183681,
+      "languages": {
+        "python3": {"file":"solution.py","id":2098951185,"status":"Accepted","lang":"python3","timestamp":1786183681,"runtime":"38 ms","memory":"31.6 MB"}
+      },
+      "submissions": [
+        {"id":2098951185,"status":"Accepted","lang":"python3","timestamp":1786183681,"runtime":"38 ms","memory":"31.6 MB"}
+      ]
+    },
+    "construct-binary-tree-from-preorder-and-inorder-traversal": {
+      "id": "105",
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Divide and Conquer","Tree","Binary Tree"],
+      "topic": "Array",
+      "dir": "Array/0105-construct-binary-tree-from-preorder-and-inorder-traversal",
+      "first_attempt_at": 1786183887,
+      "last_attempt_at": 1786183887,
+      "solved_at": 1786183887,
+      "languages": {
+        "python3": {"file":"solution.py","id":2098954879,"status":"Accepted","lang":"python3","timestamp":1786183887,"runtime":"88 ms","memory":"90.9 MB"}
+      },
+      "submissions": [
+        {"id":2098954879,"status":"Accepted","lang":"python3","timestamp":1786183887,"runtime":"88 ms","memory":"90.9 MB"}
+      ]
+    },
+    "construct-binary-tree-from-inorder-and-postorder-traversal": {
+      "id": "106",
+      "title": "Construct Binary Tree from Inorder and Postorder Traversal",
+      "slug": "construct-binary-tree-from-inorder-and-postorder-traversal",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Divide and Conquer","Tree","Binary Tree"],
+      "topic": "Array",
+      "dir": "Array/0106-construct-binary-tree-from-inorder-and-postorder-traversal",
+      "first_attempt_at": 1786183991,
+      "last_attempt_at": 1786183991,
+      "solved_at": 1786183991,
+      "languages": {
+        "python3": {"file":"solution.py","id":2098956721,"status":"Accepted","lang":"python3","timestamp":1786183991,"runtime":"84 ms","memory":"90.8 MB"}
+      },
+      "submissions": [
+        {"id":2098956721,"status":"Accepted","lang":"python3","timestamp":1786183991,"runtime":"84 ms","memory":"90.8 MB"}
+      ]
+    },
+    "search-insert-position": {
+      "id": "35",
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "difficulty": "Easy",
+      "tags": ["Array","Binary Search"],
+      "topic": "Array",
+      "dir": "Array/0035-search-insert-position",
+      "first_attempt_at": 1786197680,
+      "last_attempt_at": 1786197680,
+      "solved_at": 1786197680,
+      "languages": {
+        "python3": {"file":"solution.py","id":2099175344,"status":"Accepted","lang":"python3","timestamp":1786197680,"runtime":"0 ms","memory":"19.9 MB"}
+      },
+      "submissions": [
+        {"id":2099175344,"status":"Accepted","lang":"python3","timestamp":1786197680,"runtime":"0 ms","memory":"19.9 MB"}
+      ]
+    },
+    "convert-sorted-array-to-binary-search-tree": {
+      "id": "108",
+      "title": "Convert Sorted Array to Binary Search Tree",
+      "slug": "convert-sorted-array-to-binary-search-tree",
+      "difficulty": "Easy",
+      "tags": ["Array","Divide and Conquer","Tree","Binary Search Tree","Binary Tree"],
+      "topic": "Array",
+      "dir": "Array/0108-convert-sorted-array-to-binary-search-tree",
+      "first_attempt_at": 1786297793,
+      "last_attempt_at": 1786297859,
+      "solved_at": 1786297793,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100686803,"status":"Accepted","lang":"python3","timestamp":1786297859,"runtime":"4 ms","memory":"20.2 MB"}
+      },
+      "submissions": [
+        {"id":2100685298,"status":"Accepted","lang":"python3","timestamp":1786297793,"runtime":null,"memory":null},
+        {"id":2100686803,"status":"Accepted","lang":"python3","timestamp":1786297859,"runtime":"4 ms","memory":"20.2 MB"}
+      ]
+    },
+    "convert-sorted-list-to-binary-search-tree": {
+      "id": "109",
+      "title": "Convert Sorted List to Binary Search Tree",
+      "slug": "convert-sorted-list-to-binary-search-tree",
+      "difficulty": "Medium",
+      "tags": ["Linked List","Divide and Conquer","Tree","Binary Search Tree","Binary Tree"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0109-convert-sorted-list-to-binary-search-tree",
+      "first_attempt_at": 1786297944,
+      "last_attempt_at": 1786297944,
+      "solved_at": 1786297944,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100688665,"status":"Accepted","lang":"python3","timestamp":1786297944,"runtime":"3 ms","memory":"21.4 MB"}
+      },
+      "submissions": [
+        {"id":2100688665,"status":"Accepted","lang":"python3","timestamp":1786297944,"runtime":"3 ms","memory":"21.4 MB"}
+      ]
+    },
+    "sort-list": {
+      "id": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "difficulty": "Medium",
+      "tags": ["Linked List","Two Pointers","Divide and Conquer","Sorting","Merge Sort"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0148-sort-list",
+      "first_attempt_at": 1786297996,
+      "last_attempt_at": 1786297996,
+      "solved_at": 1786297996,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100689845,"status":"Accepted","lang":"python3","timestamp":1786297996,"runtime":"163 ms","memory":"40.6 MB"}
+      },
+      "submissions": [
+        {"id":2100689845,"status":"Accepted","lang":"python3","timestamp":1786297996,"runtime":"163 ms","memory":"40.6 MB"}
+      ]
+    },
+    "majority-element": {
+      "id": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "difficulty": "Easy",
+      "tags": ["Array","Hash Table","Divide and Conquer","Sorting","Counting","Boyer–Moore Majority Vote Algorithm"],
+      "topic": "Array",
+      "dir": "Array/0169-majority-element",
+      "first_attempt_at": 1786298094,
+      "last_attempt_at": 1786298094,
+      "solved_at": 1786298094,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100692029,"status":"Accepted","lang":"python3","timestamp":1786298094,"runtime":"3 ms","memory":"21.1 MB"}
+      },
+      "submissions": [
+        {"id":2100692029,"status":"Accepted","lang":"python3","timestamp":1786298094,"runtime":"3 ms","memory":"21.1 MB"}
+      ]
+    },
+    "reverse-bits": {
+      "id": "190",
+      "title": "Reverse Bits",
+      "slug": "reverse-bits",
+      "difficulty": "Easy",
+      "tags": ["Divide and Conquer","Bit Manipulation"],
+      "topic": "Bit Manipulation",
+      "dir": "Bit-Manipulation/0190-reverse-bits",
+      "first_attempt_at": 1786298148,
+      "last_attempt_at": 1786298148,
+      "solved_at": 1786298148,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100693212,"status":"Accepted","lang":"python3","timestamp":1786298148,"runtime":"50 ms","memory":"19.4 MB"}
+      },
+      "submissions": [
+        {"id":2100693212,"status":"Accepted","lang":"python3","timestamp":1786298148,"runtime":"50 ms","memory":"19.4 MB"}
+      ]
+    },
+    "number-of-1-bits": {
+      "id": "191",
+      "title": "Number of 1 Bits",
+      "slug": "number-of-1-bits",
+      "difficulty": "Easy",
+      "tags": ["Divide and Conquer","Bit Manipulation"],
+      "topic": "Bit Manipulation",
+      "dir": "Bit-Manipulation/0191-number-of-1-bits",
+      "first_attempt_at": 1786298210,
+      "last_attempt_at": 1786298210,
+      "solved_at": 1786298210,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100694575,"status":"Accepted","lang":"python3","timestamp":1786298210,"runtime":"0 ms","memory":"19.1 MB"}
+      },
+      "submissions": [
+        {"id":2100694575,"status":"Accepted","lang":"python3","timestamp":1786298210,"runtime":"0 ms","memory":"19.1 MB"}
+      ]
+    }
+  }
+}
