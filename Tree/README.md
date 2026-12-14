@@ -23,3 +23,4 @@ Filed under their main topic, but they use this one too.
 | 427 | [Construct Quad Tree](../Array/0427-construct-quad-tree/README.md) | Array | Medium | Solved |
 | 654 | [Maximum Binary Tree](../Array/0654-maximum-binary-tree/README.md) | Array | Medium | Solved |
 | 889 | [Construct Binary Tree from Preorder and Postorder Traversal](../Array/0889-construct-binary-tree-from-preorder-and-postorder-traversal/README.md) | Array | Medium | Solved |
+| 1382 | [Balance a Binary Search Tree](../Greedy/1382-balance-a-binary-search-tree/README.md) | Greedy | Medium | Solved |

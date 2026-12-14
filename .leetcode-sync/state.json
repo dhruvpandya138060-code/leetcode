@@ -544,6 +544,276 @@
       "submissions": [
         {"id":2100712288,"status":"Accepted","lang":"python3","timestamp":1786299019,"runtime":"44 ms","memory":"24.1 MB"}
       ]
+    },
+    "balance-a-binary-search-tree": {
+      "id": "1382",
+      "title": "Balance a Binary Search Tree",
+      "slug": "balance-a-binary-search-tree",
+      "difficulty": "Medium",
+      "tags": ["Divide and Conquer","Greedy","Tree","Depth-First Search","Binary Search Tree","Binary Tree"],
+      "topic": "Greedy",
+      "dir": "Greedy/1382-balance-a-binary-search-tree",
+      "first_attempt_at": 1786299134,
+      "last_attempt_at": 1786299134,
+      "solved_at": 1786299134,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100714657,"status":"Accepted","lang":"python3","timestamp":1786299134,"runtime":"28 ms","memory":"26.3 MB"}
+      },
+      "submissions": [
+        {"id":2100714657,"status":"Accepted","lang":"python3","timestamp":1786299134,"runtime":"28 ms","memory":"26.3 MB"}
+      ]
+    },
+    "find-kth-largest-xor-coordinate-value": {
+      "id": "1738",
+      "title": "Find Kth Largest XOR Coordinate Value",
+      "slug": "find-kth-largest-xor-coordinate-value",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Bit Manipulation","Sorting","Heap (Priority Queue)","Matrix","Prefix Sum","Quickselect"],
+      "topic": "Array",
+      "dir": "Array/1738-find-kth-largest-xor-coordinate-value",
+      "first_attempt_at": 1786299211,
+      "last_attempt_at": 1786299211,
+      "solved_at": 1786299211,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100716289,"status":"Accepted","lang":"python3","timestamp":1786299211,"runtime":"857 ms","memory":"50.1 MB"}
+      },
+      "submissions": [
+        {"id":2100716289,"status":"Accepted","lang":"python3","timestamp":1786299211,"runtime":"857 ms","memory":"50.1 MB"}
+      ]
+    },
+    "longest-nice-substring": {
+      "id": "1763",
+      "title": "Longest Nice Substring",
+      "slug": "longest-nice-substring",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Divide and Conquer","Bit Manipulation","Sliding Window"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/1763-longest-nice-substring",
+      "first_attempt_at": 1786299273,
+      "last_attempt_at": 1786299273,
+      "solved_at": 1786299273,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100717642,"status":"Accepted","lang":"python3","timestamp":1786299273,"runtime":"0 ms","memory":"19.4 MB"}
+      },
+      "submissions": [
+        {"id":2100717642,"status":"Accepted","lang":"python3","timestamp":1786299273,"runtime":"0 ms","memory":"19.4 MB"}
+      ]
+    },
+    "find-the-kth-largest-integer-in-the-array": {
+      "id": "1985",
+      "title": "Find the Kth Largest Integer in the Array",
+      "slug": "find-the-kth-largest-integer-in-the-array",
+      "difficulty": "Medium",
+      "tags": ["Array","String","Divide and Conquer","Sorting","Heap (Priority Queue)","Quickselect"],
+      "topic": "Array",
+      "dir": "Array/1985-find-the-kth-largest-integer-in-the-array",
+      "first_attempt_at": 1786299327,
+      "last_attempt_at": 1786299327,
+      "solved_at": 1786299327,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100718800,"status":"Accepted","lang":"python3","timestamp":1786299327,"runtime":"22 ms","memory":"26.8 MB"}
+      },
+      "submissions": [
+        {"id":2100718800,"status":"Accepted","lang":"python3","timestamp":1786299327,"runtime":"22 ms","memory":"26.8 MB"}
+      ]
+    },
+    "query-kth-smallest-trimmed-number": {
+      "id": "2343",
+      "title": "Query Kth Smallest Trimmed Number",
+      "slug": "query-kth-smallest-trimmed-number",
+      "difficulty": "Medium",
+      "tags": ["Array","String","Divide and Conquer","Sorting","Heap (Priority Queue)","Radix Sort","Quickselect"],
+      "topic": "Array",
+      "dir": "Array/2343-query-kth-smallest-trimmed-number",
+      "first_attempt_at": 1786299373,
+      "last_attempt_at": 1786299373,
+      "solved_at": 1786299373,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100719753,"status":"Accepted","lang":"python3","timestamp":1786299373,"runtime":"311 ms","memory":"19.3 MB"}
+      },
+      "submissions": [
+        {"id":2100719753,"status":"Accepted","lang":"python3","timestamp":1786299373,"runtime":"311 ms","memory":"19.3 MB"}
+      ]
+    },
+    "fill-a-special-grid": {
+      "id": "3537",
+      "title": "Fill a Special Grid",
+      "slug": "fill-a-special-grid",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Matrix"],
+      "topic": "Array",
+      "dir": "Array/3537-fill-a-special-grid",
+      "first_attempt_at": 1786299475,
+      "last_attempt_at": 1786299475,
+      "solved_at": 1786299475,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100721995,"status":"Accepted","lang":"python3","timestamp":1786299475,"runtime":"103 ms","memory":"91.6 MB"}
+      },
+      "submissions": [
+        {"id":2100721995,"status":"Accepted","lang":"python3","timestamp":1786299475,"runtime":"103 ms","memory":"91.6 MB"}
+      ]
+    },
+    "xor-after-range-multiplication-queries-i": {
+      "id": "3653",
+      "title": "XOR After Range Multiplication Queries I",
+      "slug": "xor-after-range-multiplication-queries-i",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Simulation","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/3653-xor-after-range-multiplication-queries-i",
+      "first_attempt_at": 1786299526,
+      "last_attempt_at": 1786299526,
+      "solved_at": 1786299526,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100723048,"status":"Accepted","lang":"python3","timestamp":1786299526,"runtime":"1684 ms","memory":"20 MB"}
+      },
+      "submissions": [
+        {"id":2100723048,"status":"Accepted","lang":"python3","timestamp":1786299526,"runtime":"1684 ms","memory":"20 MB"}
+      ]
+    },
+    "longest-balanced-subarray-i": {
+      "id": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Divide and Conquer","Segment Tree","Prefix Sum"],
+      "topic": "Array",
+      "dir": "Array/3719-longest-balanced-subarray-i",
+      "first_attempt_at": 1786299567,
+      "last_attempt_at": 1786299567,
+      "solved_at": 1786299567,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100723893,"status":"Accepted","lang":"python3","timestamp":1786299567,"runtime":"1306 ms","memory":"19.4 MB"}
+      },
+      "submissions": [
+        {"id":2100723893,"status":"Accepted","lang":"python3","timestamp":1786299567,"runtime":"1306 ms","memory":"19.4 MB"}
+      ]
+    },
+    "count-commas-in-range-ii": {
+      "id": "3871",
+      "title": "Count Commas in Range II",
+      "slug": "count-commas-in-range-ii",
+      "difficulty": "Medium",
+      "tags": ["Math"],
+      "topic": "Math",
+      "dir": "Math/3871-count-commas-in-range-ii",
+      "first_attempt_at": 1788969871,
+      "last_attempt_at": 1788969871,
+      "solved_at": 1788969871,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136545571,"status":"Accepted","lang":"python3","timestamp":1788969871,"runtime":"0 ms","memory":"19.3 MB"}
+      },
+      "submissions": [
+        {"id":2136545571,"status":"Accepted","lang":"python3","timestamp":1788969871,"runtime":"0 ms","memory":"19.3 MB"}
+      ]
+    },
+    "longest-palindrome": {
+      "id": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Greedy"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0409-longest-palindrome",
+      "first_attempt_at": 1788969929,
+      "last_attempt_at": 1788969929,
+      "solved_at": 1788969929,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136546773,"status":"Accepted","lang":"python3","timestamp":1788969929,"runtime":"0 ms","memory":"19.3 MB"}
+      },
+      "submissions": [
+        {"id":2136546773,"status":"Accepted","lang":"python3","timestamp":1788969929,"runtime":"0 ms","memory":"19.3 MB"}
+      ]
+    },
+    "assign-cookies": {
+      "id": "455",
+      "title": "Assign Cookies",
+      "slug": "assign-cookies",
+      "difficulty": "Easy",
+      "tags": ["Array","Two Pointers","Greedy","Sorting","Quicksort"],
+      "topic": "Array",
+      "dir": "Array/0455-assign-cookies",
+      "first_attempt_at": 1788969994,
+      "last_attempt_at": 1788969994,
+      "solved_at": 1788969994,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136548126,"status":"Accepted","lang":"python3","timestamp":1788969994,"runtime":"27 ms","memory":"22 MB"}
+      },
+      "submissions": [
+        {"id":2136548126,"status":"Accepted","lang":"python3","timestamp":1788969994,"runtime":"27 ms","memory":"22 MB"}
+      ]
+    },
+    "array-partition": {
+      "id": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy","Sorting","Counting Sort"],
+      "topic": "Array",
+      "dir": "Array/0561-array-partition",
+      "first_attempt_at": 1788970039,
+      "last_attempt_at": 1788970039,
+      "solved_at": 1788970039,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136549066,"status":"Accepted","lang":"python3","timestamp":1788970039,"runtime":"24 ms","memory":"21.5 MB"}
+      },
+      "submissions": [
+        {"id":2136549066,"status":"Accepted","lang":"python3","timestamp":1788970039,"runtime":"24 ms","memory":"21.5 MB"}
+      ]
+    },
+    "can-place-flowers": {
+      "id": "605",
+      "title": "Can Place Flowers",
+      "slug": "can-place-flowers",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy"],
+      "topic": "Array",
+      "dir": "Array/0605-can-place-flowers",
+      "first_attempt_at": 1788970081,
+      "last_attempt_at": 1788970081,
+      "solved_at": 1788970081,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136549983,"status":"Accepted","lang":"python3","timestamp":1788970081,"runtime":"13 ms","memory":"19.5 MB"}
+      },
+      "submissions": [
+        {"id":2136549983,"status":"Accepted","lang":"python3","timestamp":1788970081,"runtime":"13 ms","memory":"19.5 MB"}
+      ]
+    },
+    "valid-palindrome-ii": {
+      "id": "680",
+      "title": "Valid Palindrome II",
+      "slug": "valid-palindrome-ii",
+      "difficulty": "Easy",
+      "tags": ["Two Pointers","String","Greedy"],
+      "topic": "Two Pointers",
+      "dir": "Two-Pointers/0680-valid-palindrome-ii",
+      "first_attempt_at": 1788970124,
+      "last_attempt_at": 1788970124,
+      "solved_at": 1788970124,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136550908,"status":"Accepted","lang":"python3","timestamp":1788970124,"runtime":"48 ms","memory":"19.5 MB"}
+      },
+      "submissions": [
+        {"id":2136550908,"status":"Accepted","lang":"python3","timestamp":1788970124,"runtime":"48 ms","memory":"19.5 MB"}
+      ]
+    },
+    "lemonade-change": {
+      "id": "860",
+      "title": "Lemonade Change",
+      "slug": "lemonade-change",
+      "difficulty": "Easy",
+      "tags": ["Array","Greedy"],
+      "topic": "Array",
+      "dir": "Array/0860-lemonade-change",
+      "first_attempt_at": 1788970169,
+      "last_attempt_at": 1788970169,
+      "solved_at": 1788970169,
+      "languages": {
+        "python3": {"file":"solution.py","id":2136551812,"status":"Accepted","lang":"python3","timestamp":1788970169,"runtime":"3 ms","memory":"23.4 MB"}
+      },
+      "submissions": [
+        {"id":2136551812,"status":"Accepted","lang":"python3","timestamp":1788970169,"runtime":"3 ms","memory":"23.4 MB"}
+      ]
     }
   }
 }
