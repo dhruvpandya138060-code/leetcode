@@ -274,6 +274,276 @@
       "submissions": [
         {"id":2100694575,"status":"Accepted","lang":"python3","timestamp":1786298210,"runtime":"0 ms","memory":"19.1 MB"}
       ]
+    },
+    "kth-largest-element-in-an-array": {
+      "id": "215",
+      "title": "Kth Largest Element in an Array",
+      "slug": "kth-largest-element-in-an-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Sorting","Heap (Priority Queue)","Quickselect"],
+      "topic": "Array",
+      "dir": "Array/0215-kth-largest-element-in-an-array",
+      "first_attempt_at": 1786298316,
+      "last_attempt_at": 1786298316,
+      "solved_at": 1786298316,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100696866,"status":"Accepted","lang":"python3","timestamp":1786298316,"runtime":"109 ms","memory":"30.9 MB"}
+      },
+      "submissions": [
+        {"id":2100696866,"status":"Accepted","lang":"python3","timestamp":1786298316,"runtime":"109 ms","memory":"30.9 MB"}
+      ]
+    },
+    "search-a-2d-matrix-ii": {
+      "id": "240",
+      "title": "Search a 2D Matrix II",
+      "slug": "search-a-2d-matrix-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Binary Search","Divide and Conquer","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0240-search-a-2d-matrix-ii",
+      "first_attempt_at": 1786298364,
+      "last_attempt_at": 1786298364,
+      "solved_at": 1786298364,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100697945,"status":"Accepted","lang":"python3","timestamp":1786298364,"runtime":"136 ms","memory":"25.4 MB"}
+      },
+      "submissions": [
+        {"id":2100697945,"status":"Accepted","lang":"python3","timestamp":1786298364,"runtime":"136 ms","memory":"25.4 MB"}
+      ]
+    },
+    "range-sum-query-mutable": {
+      "id": "307",
+      "title": "Range Sum Query - Mutable",
+      "slug": "range-sum-query-mutable",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Design","Binary Indexed Tree","Segment Tree","Sqrt Decomposition"],
+      "topic": "Array",
+      "dir": "Array/0307-range-sum-query-mutable",
+      "first_attempt_at": 1786298411,
+      "last_attempt_at": 1786298411,
+      "solved_at": 1786298411,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100698952,"status":"Accepted","lang":"python3","timestamp":1786298411,"runtime":"372 ms","memory":"38.1 MB"}
+      },
+      "submissions": [
+        {"id":2100698952,"status":"Accepted","lang":"python3","timestamp":1786298411,"runtime":"372 ms","memory":"38.1 MB"}
+      ]
+    },
+    "wiggle-sort-ii": {
+      "id": "324",
+      "title": "Wiggle Sort II",
+      "slug": "wiggle-sort-ii",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Greedy","Sorting","Quickselect"],
+      "topic": "Array",
+      "dir": "Array/0324-wiggle-sort-ii",
+      "first_attempt_at": 1786298481,
+      "last_attempt_at": 1786298481,
+      "solved_at": 1786298481,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100700507,"status":"Accepted","lang":"python3","timestamp":1786298481,"runtime":"12 ms","memory":"20.8 MB"}
+      },
+      "submissions": [
+        {"id":2100700507,"status":"Accepted","lang":"python3","timestamp":1786298481,"runtime":"12 ms","memory":"20.8 MB"}
+      ]
+    },
+    "top-k-frequent-elements": {
+      "id": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Divide and Conquer","Sorting","Heap (Priority Queue)","Bucket Sort","Counting","Quickselect"],
+      "topic": "Array",
+      "dir": "Array/0347-top-k-frequent-elements",
+      "first_attempt_at": 1786298524,
+      "last_attempt_at": 1786298524,
+      "solved_at": 1786298524,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100701455,"status":"Accepted","lang":"python3","timestamp":1786298524,"runtime":"12 ms","memory":"24.7 MB"}
+      },
+      "submissions": [
+        {"id":2100701455,"status":"Accepted","lang":"python3","timestamp":1786298524,"runtime":"12 ms","memory":"24.7 MB"}
+      ]
+    },
+    "super-pow": {
+      "id": "372",
+      "title": "Super Pow",
+      "slug": "super-pow",
+      "difficulty": "Medium",
+      "tags": ["Math","Divide and Conquer","Euler's Totient Function","Euler's Theorem"],
+      "topic": "Math",
+      "dir": "Math/0372-super-pow",
+      "first_attempt_at": 1786298572,
+      "last_attempt_at": 1786298572,
+      "solved_at": 1786298572,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100702550,"status":"Accepted","lang":"python3","timestamp":1786298572,"runtime":"10 ms","memory":"19.4 MB"}
+      },
+      "submissions": [
+        {"id":2100702550,"status":"Accepted","lang":"python3","timestamp":1786298572,"runtime":"10 ms","memory":"19.4 MB"}
+      ]
+    },
+    "longest-substring-with-at-least-k-repeating-characters": {
+      "id": "395",
+      "title": "Longest Substring with At Least K Repeating Characters",
+      "slug": "longest-substring-with-at-least-k-repeating-characters",
+      "difficulty": "Medium",
+      "tags": ["Hash Table","String","Divide and Conquer","Sliding Window"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0395-longest-substring-with-at-least-k-repeating-characters",
+      "first_attempt_at": 1786298626,
+      "last_attempt_at": 1786298626,
+      "solved_at": 1786298626,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100703753,"status":"Accepted","lang":"python3","timestamp":1786298626,"runtime":"42 ms","memory":"19.3 MB"}
+      },
+      "submissions": [
+        {"id":2100703753,"status":"Accepted","lang":"python3","timestamp":1786298626,"runtime":"42 ms","memory":"19.3 MB"}
+      ]
+    },
+    "construct-quad-tree": {
+      "id": "427",
+      "title": "Construct Quad Tree",
+      "slug": "construct-quad-tree",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Tree","Matrix"],
+      "topic": "Array",
+      "dir": "Array/0427-construct-quad-tree",
+      "first_attempt_at": 1786298672,
+      "last_attempt_at": 1786298672,
+      "solved_at": 1786298672,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100704731,"status":"Accepted","lang":"python3","timestamp":1786298672,"runtime":"99 ms","memory":"20.3 MB"}
+      },
+      "submissions": [
+        {"id":2100704731,"status":"Accepted","lang":"python3","timestamp":1786298672,"runtime":"99 ms","memory":"20.3 MB"}
+      ]
+    },
+    "logical-or-of-two-binary-grids-represented-as-quad-trees": {
+      "id": "558",
+      "title": "Logical OR of Two Binary Grids Represented as Quad-Trees",
+      "slug": "logical-or-of-two-binary-grids-represented-as-quad-trees",
+      "difficulty": "Medium",
+      "tags": ["Divide and Conquer","Tree"],
+      "topic": "Tree",
+      "dir": "Tree/0558-logical-or-of-two-binary-grids-represented-as-quad-trees",
+      "first_attempt_at": 1786298723,
+      "last_attempt_at": 1786298723,
+      "solved_at": 1786298723,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100705867,"status":"Accepted","lang":"python3","timestamp":1786298723,"runtime":"62 ms","memory":"19.7 MB"}
+      },
+      "submissions": [
+        {"id":2100705867,"status":"Accepted","lang":"python3","timestamp":1786298723,"runtime":"62 ms","memory":"19.7 MB"}
+      ]
+    },
+    "maximum-binary-tree": {
+      "id": "654",
+      "title": "Maximum Binary Tree",
+      "slug": "maximum-binary-tree",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Stack","Tree","Monotonic Stack","Binary Tree","Cartesian Tree"],
+      "topic": "Array",
+      "dir": "Array/0654-maximum-binary-tree",
+      "first_attempt_at": 1786298763,
+      "last_attempt_at": 1786298763,
+      "solved_at": 1786298763,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100706723,"status":"Accepted","lang":"python3","timestamp":1786298763,"runtime":"31 ms","memory":"20.9 MB"}
+      },
+      "submissions": [
+        {"id":2100706723,"status":"Accepted","lang":"python3","timestamp":1786298763,"runtime":"31 ms","memory":"20.9 MB"}
+      ]
+    },
+    "construct-binary-tree-from-preorder-and-postorder-traversal": {
+      "id": "889",
+      "title": "Construct Binary Tree from Preorder and Postorder Traversal",
+      "slug": "construct-binary-tree-from-preorder-and-postorder-traversal",
+      "difficulty": "Medium",
+      "tags": ["Array","Hash Table","Divide and Conquer","Tree","Binary Tree"],
+      "topic": "Array",
+      "dir": "Array/0889-construct-binary-tree-from-preorder-and-postorder-traversal",
+      "first_attempt_at": 1786298828,
+      "last_attempt_at": 1786298828,
+      "solved_at": 1786298828,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100708217,"status":"Accepted","lang":"python3","timestamp":1786298828,"runtime":"0 ms","memory":"19.5 MB"}
+      },
+      "submissions": [
+        {"id":2100708217,"status":"Accepted","lang":"python3","timestamp":1786298828,"runtime":"0 ms","memory":"19.5 MB"}
+      ]
+    },
+    "sort-an-array": {
+      "id": "912",
+      "title": "Sort an Array",
+      "slug": "sort-an-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Sorting","Heap (Priority Queue)","Merge Sort","Bucket Sort","Radix Sort","Counting Sort"],
+      "topic": "Array",
+      "dir": "Array/0912-sort-an-array",
+      "first_attempt_at": 1786298873,
+      "last_attempt_at": 1786298873,
+      "solved_at": 1786298873,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100709205,"status":"Accepted","lang":"python3","timestamp":1786298873,"runtime":"857 ms","memory":"26.1 MB"}
+      },
+      "submissions": [
+        {"id":2100709205,"status":"Accepted","lang":"python3","timestamp":1786298873,"runtime":"857 ms","memory":"26.1 MB"}
+      ]
+    },
+    "maximum-sum-circular-subarray": {
+      "id": "918",
+      "title": "Maximum Sum Circular Subarray",
+      "slug": "maximum-sum-circular-subarray",
+      "difficulty": "Medium",
+      "tags": ["Array","Divide and Conquer","Dynamic Programming","Queue","Monotonic Queue"],
+      "topic": "Array",
+      "dir": "Array/0918-maximum-sum-circular-subarray",
+      "first_attempt_at": 1786298920,
+      "last_attempt_at": 1786298920,
+      "solved_at": 1786298920,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100710226,"status":"Accepted","lang":"python3","timestamp":1786298920,"runtime":"46 ms","memory":"24.1 MB"}
+      },
+      "submissions": [
+        {"id":2100710226,"status":"Accepted","lang":"python3","timestamp":1786298920,"runtime":"46 ms","memory":"24.1 MB"}
+      ]
+    },
+    "beautiful-array": {
+      "id": "932",
+      "title": "Beautiful Array",
+      "slug": "beautiful-array",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Divide and Conquer"],
+      "topic": "Array",
+      "dir": "Array/0932-beautiful-array",
+      "first_attempt_at": 1786298970,
+      "last_attempt_at": 1786298970,
+      "solved_at": 1786298970,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100711297,"status":"Accepted","lang":"python3","timestamp":1786298970,"runtime":"1 ms","memory":"19.3 MB"}
+      },
+      "submissions": [
+        {"id":2100711297,"status":"Accepted","lang":"python3","timestamp":1786298970,"runtime":"1 ms","memory":"19.3 MB"}
+      ]
+    },
+    "k-closest-points-to-origin": {
+      "id": "973",
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "tags": ["Array","Math","Divide and Conquer","Geometry","Sorting","Heap (Priority Queue)","Quickselect","K-D Tree"],
+      "topic": "Array",
+      "dir": "Array/0973-k-closest-points-to-origin",
+      "first_attempt_at": 1786299019,
+      "last_attempt_at": 1786299019,
+      "solved_at": 1786299019,
+      "languages": {
+        "python3": {"file":"solution.py","id":2100712288,"status":"Accepted","lang":"python3","timestamp":1786299019,"runtime":"44 ms","memory":"24.1 MB"}
+      },
+      "submissions": [
+        {"id":2100712288,"status":"Accepted","lang":"python3","timestamp":1786299019,"runtime":"44 ms","memory":"24.1 MB"}
+      ]
     }
   }
 }
