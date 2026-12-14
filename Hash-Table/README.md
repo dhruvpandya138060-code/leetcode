@@ -4,11 +4,14 @@
 
 | Problems | Solved | Attempted | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- | --- |
-| 4 | 4 | 0 | 3 | 1 | 0 |
+| 7 | 7 | 0 | 6 | 1 | 0 |
 
 | # | Problem | Difficulty | Status | Submissions | Languages | Solved on |
 | --- | --- | --- | --- | --- | --- | --- |
+| 141 | [Linked List Cycle](../Hash-Table/0141-linked-list-cycle/README.md) | Easy | Solved | 1 | cpp | 2026-10-21 |
 | 242 | [Valid Anagram](../Hash-Table/0242-valid-anagram/README.md) | Easy | Solved | 1 | cpp | 2026-10-12 |
+| 383 | [Ransom Note](../Hash-Table/0383-ransom-note/README.md) | Easy | Solved | 1 | cpp | 2026-10-21 |
+| 387 | [First Unique Character in a String](../Hash-Table/0387-first-unique-character-in-a-string/README.md) | Easy | Solved | 1 | cpp | 2026-10-21 |
 | 395 | [Longest Substring with At Least K Repeating Characters](../Hash-Table/0395-longest-substring-with-at-least-k-repeating-characters/README.md) | Medium | Solved | 1 | python3 | 2026-08-09 |
 | 409 | [Longest Palindrome](../Hash-Table/0409-longest-palindrome/README.md) | Easy | Solved | 1 | python3 | 2026-09-09 |
 | 1763 | [Longest Nice Substring](../Hash-Table/1763-longest-nice-substring/README.md) | Easy | Solved | 1 | python3 | 2026-08-09 |

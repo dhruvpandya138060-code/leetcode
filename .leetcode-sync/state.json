@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "synced_through": 0,
+  "synced_through": 2184600933,
   "problems": {
     "remove-element": {
       "id": "27",
@@ -1355,6 +1355,134 @@
       },
       "submissions": [
         {"id":2177841821,"status":"Accepted","lang":"cpp","timestamp":1792578229,"runtime":"0 ms","memory":"10.1 MB"}
+      ]
+    },
+    "first-unique-character-in-a-string": {
+      "id": "387",
+      "title": "First Unique Character in a String",
+      "slug": "first-unique-character-in-a-string",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Queue","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0387-first-unique-character-in-a-string",
+      "first_attempt_at": 1792578298,
+      "last_attempt_at": 1792578298,
+      "solved_at": 1792578298,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2177842637,"status":"Accepted","lang":"cpp","timestamp":1792578298,"runtime":"4 ms","memory":"14.5 MB"}
+      },
+      "submissions": [
+        {"id":2177842637,"status":"Accepted","lang":"cpp","timestamp":1792578298,"runtime":"4 ms","memory":"14.5 MB"}
+      ]
+    },
+    "ransom-note": {
+      "id": "383",
+      "title": "Ransom Note",
+      "slug": "ransom-note",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","String","Counting"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0383-ransom-note",
+      "first_attempt_at": 1792578346,
+      "last_attempt_at": 1792578346,
+      "solved_at": 1792578346,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2177843202,"status":"Accepted","lang":"cpp","timestamp":1792578346,"runtime":"3 ms","memory":"12.5 MB"}
+      },
+      "submissions": [
+        {"id":2177843202,"status":"Accepted","lang":"cpp","timestamp":1792578346,"runtime":"3 ms","memory":"12.5 MB"}
+      ]
+    },
+    "linked-list-cycle": {
+      "id": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "difficulty": "Easy",
+      "tags": ["Hash Table","Linked List","Two Pointers","Floyd's Cycle Finding Algorithm"],
+      "topic": "Hash Table",
+      "dir": "Hash-Table/0141-linked-list-cycle",
+      "first_attempt_at": 1792578579,
+      "last_attempt_at": 1792578579,
+      "solved_at": 1792578579,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2177845972,"status":"Accepted","lang":"cpp","timestamp":1792578579,"runtime":"11 ms","memory":"11.8 MB"}
+      },
+      "submissions": [
+        {"id":2177845972,"status":"Accepted","lang":"cpp","timestamp":1792578579,"runtime":"11 ms","memory":"11.8 MB"}
+      ]
+    },
+    "palindrome-linked-list": {
+      "id": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "difficulty": "Easy",
+      "tags": ["Linked List","Two Pointers","Stack","Recursion"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0234-palindrome-linked-list",
+      "first_attempt_at": 1793008913,
+      "last_attempt_at": 1793009118,
+      "solved_at": 1793008913,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2182110566,"status":"Accepted","lang":"cpp","timestamp":1793009118,"runtime":"3 ms","memory":"117.9 MB"}
+      },
+      "submissions": [
+        {"id":2182108367,"status":"Accepted","lang":"cpp","timestamp":1793008913,"runtime":null,"memory":null},
+        {"id":2182110213,"status":"Accepted","lang":"cpp","timestamp":1793009086,"runtime":null,"memory":null},
+        {"id":2182110566,"status":"Accepted","lang":"cpp","timestamp":1793009118,"runtime":"3 ms","memory":"117.9 MB"}
+      ]
+    },
+    "merge-two-sorted-lists": {
+      "id": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "tags": ["Linked List","Recursion"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0021-merge-two-sorted-lists",
+      "first_attempt_at": 1793181682,
+      "last_attempt_at": 1793181682,
+      "solved_at": 1793181682,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2183805454,"status":"Accepted","lang":"cpp","timestamp":1793181682,"runtime":"0 ms","memory":"19.5 MB"}
+      },
+      "submissions": [
+        {"id":2183805454,"status":"Accepted","lang":"cpp","timestamp":1793181682,"runtime":"0 ms","memory":"19.5 MB"}
+      ]
+    },
+    "remove-nth-node-from-end-of-list": {
+      "id": "19",
+      "title": "Remove Nth Node From End of List",
+      "slug": "remove-nth-node-from-end-of-list",
+      "difficulty": "Medium",
+      "tags": ["Linked List","Two Pointers"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0019-remove-nth-node-from-end-of-list",
+      "first_attempt_at": 1793181782,
+      "last_attempt_at": 1793181782,
+      "solved_at": 1793181782,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2183806532,"status":"Accepted","lang":"cpp","timestamp":1793181782,"runtime":"0 ms","memory":"15 MB"}
+      },
+      "submissions": [
+        {"id":2183806532,"status":"Accepted","lang":"cpp","timestamp":1793181782,"runtime":"0 ms","memory":"15 MB"}
+      ]
+    },
+    "delete-node-in-a-linked-list": {
+      "id": "237",
+      "title": "Delete Node in a Linked List",
+      "slug": "delete-node-in-a-linked-list",
+      "difficulty": "Medium",
+      "tags": ["Linked List"],
+      "topic": "Linked List",
+      "dir": "Linked-List/0237-delete-node-in-a-linked-list",
+      "first_attempt_at": 1793266541,
+      "last_attempt_at": 1793266541,
+      "solved_at": 1793266541,
+      "languages": {
+        "cpp": {"file":"solution.cpp","id":2184600933,"status":"Accepted","lang":"cpp","timestamp":1793266541,"runtime":"9 ms","memory":"12.6 MB"}
+      },
+      "submissions": [
+        {"id":2184600933,"status":"Accepted","lang":"cpp","timestamp":1793266541,"runtime":"9 ms","memory":"12.6 MB"}
       ]
     }
   }

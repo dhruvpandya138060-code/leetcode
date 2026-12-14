@@ -28,6 +28,8 @@ Filed under their main topic, but they use this one too.
 | 125 | [Valid Palindrome](../Two-Pointers/0125-valid-palindrome/README.md) | Two Pointers | Easy | Solved |
 | 242 | [Valid Anagram](../Hash-Table/0242-valid-anagram/README.md) | Hash Table | Easy | Solved |
 | 344 | [Reverse String](../Two-Pointers/0344-reverse-string/README.md) | Two Pointers | Easy | Solved |
+| 383 | [Ransom Note](../Hash-Table/0383-ransom-note/README.md) | Hash Table | Easy | Solved |
+| 387 | [First Unique Character in a String](../Hash-Table/0387-first-unique-character-in-a-string/README.md) | Hash Table | Easy | Solved |
 | 395 | [Longest Substring with At Least K Repeating Characters](../Hash-Table/0395-longest-substring-with-at-least-k-repeating-characters/README.md) | Hash Table | Medium | Solved |
 | 409 | [Longest Palindrome](../Hash-Table/0409-longest-palindrome/README.md) | Hash Table | Easy | Solved |
 | 680 | [Valid Palindrome II](../Two-Pointers/0680-valid-palindrome-ii/README.md) | Two Pointers | Easy | Solved |
